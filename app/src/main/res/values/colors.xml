@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand Palette -->
+    <color name="md_theme_primary">#2D5BD0</color>
+    <color name="md_theme_primary_container">#D9E2FF</color>
+    <color name="md_theme_on_primary_container">#001945</color>
+
+    <color name="md_theme_secondary">#00897B</color>
+
+    <!-- Neutral Palette -->
+    <color name="app_background">#F8F9FE</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <color name="text_primary">#1A1C1E</color>
+    <color name="text_secondary">#5A6068</color>
+    <color name="md_theme_surface_variant">#F0F2F6</color>
+    <color name="divider_color">#E1E4EA</color>
+
+    <!-- Status Colors -->
+    <color name="error_red">#D32F2F</color>
+    <color name="success_green">#2E7D32</color>
+
+    <!-- Legacy Color Fallbacks -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#2D5BD0</color>
+    <color name="purple_700">#1A3EA0</color>
+    <color name="teal_200">#00897B</color>
+    <color name="teal_700">#005B52</color>
+</resources>
